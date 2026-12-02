@@ -15,7 +15,7 @@ try{if(localStorage.getItem('cjm_lock')==='1'){const t=+localStorage.getItem('cj
 <meta name="apple-mobile-web-app-title" content="CJ Metas">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIj48cG9seWdvbiBwb2ludHM9IjYsMTA0IDQyLDU2IDc4LDEwNCIgZmlsbD0iIzVEQjQ5MSIvPjxwb2x5Z29uIHBvaW50cz0iMzgsMTA0IDc4LDMwIDExOCwxMDQiIGZpbGw9IiM4Qzc0REIiLz48cmVjdCB4PSI3NCIgeT0iNCIgd2lkdGg9IjgiIGhlaWdodD0iMjgiIHJ4PSI0IiBmaWxsPSIjMkIyNjQ1Ii8+PHBvbHlnb24gcG9pbnRzPSI4Miw1IDEwOCwxNiA4MiwyNyIgZmlsbD0iI0UzQjE1RiIvPjwvc3ZnPg==">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<title>CJ Metas v10.9 — Ahorro e inversión</title>
+<title>CJ Metas v10.10 — Ahorro e inversión</title>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/xlsx-js-style@1.2.0/dist/xlsx.bundle.js"></script>
 <style>
@@ -3037,6 +3037,12 @@ table.trk.compact tr.yr-pleg .yr-cal{display:none;}
   .hito.ok.oro{box-shadow:0 0 0 2px rgba(237,194,124,.2),0 0 10px rgba(237,194,124,.5);}
 }
 @media print{.hito.ok,.hito.ok::before,.hito-ico{animation:none!important;box-shadow:none!important;}.hito.ok::before{display:none;}}
+/* ═══ v10.10 · Barra de "¿Y si aportas más?": el punto crece un poco al agarrarlo ═══ */
+#ritmoRange::-webkit-slider-thumb{transition:transform .18s ease,box-shadow .18s ease;}
+#ritmoRange:active::-webkit-slider-thumb{transform:scale(1.18);box-shadow:0 4px 14px rgba(46,158,125,.5),0 0 0 8px rgba(46,158,125,.16);}
+#ritmoRange::-moz-range-thumb{transition:transform .18s ease,box-shadow .18s ease;}
+#ritmoRange:active::-moz-range-thumb{transform:scale(1.18);}
+@media (prefers-reduced-motion:reduce){#ritmoRange::-webkit-slider-thumb,#ritmoRange::-moz-range-thumb{transition:none;}}
 </style>
 </head>
 <body data-page="res">
@@ -3084,7 +3090,7 @@ table.trk.compact tr.yr-pleg .yr-cal{display:none;}
     <div class="hero-chips fi">
       <span class="chip green">🧭 Resumen general</span>
       <span class="chip">Todos tus planes en una sola vista</span>
-      <span class="chip">Versión 10.9</span>
+      <span class="chip">Versión 10.10</span>
     </div>
     <div class="hero-title-row fi2"><h1 class="hero-title">Resumen <span class="hl">General</span></h1><img class="hero-logo" alt="Logo CJ Metas" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIj48cmVjdCB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgcng9IjI4LjgiIGZpbGw9IiNGMUVDRkMiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNC44MjkgMTkuMjAwKSBzY2FsZSgwLjcyODYpIj48Y2lyY2xlIGN4PSIyNCIgY3k9IjM0IiByPSIxMSIgZmlsbD0iI0VEQzI3QyIvPjxjaXJjbGUgY3g9IjI0IiBjeT0iMzQiIHI9IjciIGZpbGw9IiNGOEU3QzIiLz48cG9seWdvbiBwb2ludHM9IjYsMTA0IDQyLDU2IDc4LDEwNCIgZmlsbD0iIzdDQzZBQSIvPjxwb2x5Z29uIHBvaW50cz0iMzgsMTA0IDc4LDMwIDExOCwxMDQiIGZpbGw9IiNDOEI5RjIiLz48cG9seWdvbiBwb2ludHM9Ijc4LDMwIDExOCwxMDQgOTIsMTA0IiBmaWxsPSIjQTQ4RkUzIi8+PHJlY3QgeD0iNzYuNSIgeT0iOCIgd2lkdGg9IjMiIGhlaWdodD0iMjQiIHJ4PSIxLjUiIGZpbGw9IiMyQjI2NDUiLz48cG9seWdvbiBwb2ludHM9Ijc5LjUsOSAxMDEsMTUuNSA3OS41LDIyIiBmaWxsPSIjRURDMjdDIi8+PC9nPjwvc3ZnPg=="></div>
     <p class="hero-sub fi3">Cuánto has aportado, cuánto has ganado y qué tan cerca estás de cada meta, calculado con lo que has registrado en tus planes.</p>
@@ -3133,7 +3139,7 @@ table.trk.compact tr.yr-pleg .yr-cal{display:none;}
     <div class="ft-line"><strong>Autor:</strong> Carlos Jorge</div>
     <div class="ft-line"><strong>Correo:</strong> <a href="mailto:carlosgraph7@gmail.com">carlosgraph7@gmail.com</a></div>
     <div class="ft-line">Santiago, R.D.</div>
-    <div class="ft-line ft-ver">Versión 10.9</div>
+    <div class="ft-line ft-ver">Versión 10.10</div>
   </footer>
 </div>
 
@@ -3288,7 +3294,7 @@ table.trk.compact tr.yr-pleg .yr-cal{display:none;}
     <div class="ft-line"><strong>Autor:</strong> Carlos Jorge</div>
     <div class="ft-line"><strong>Correo:</strong> <a href="mailto:carlosgraph7@gmail.com">carlosgraph7@gmail.com</a></div>
     <div class="ft-line">Santiago, R.D.</div>
-    <div class="ft-line ft-ver">Versión 10.9</div>
+    <div class="ft-line ft-ver">Versión 10.10</div>
   </footer>
 </div>
 
@@ -3404,7 +3410,7 @@ table.trk.compact tr.yr-pleg .yr-cal{display:none;}
         <div class="ritmo-si-row">
           <label class="ritmo-si-k" for="ritmoRange">¿Y si aportas más cada mes?</label>
           <output class="ritmo-extra" id="ritmoExtra" for="ritmoRange">+ RD$ 0/mes</output>
-          <input type="range" id="ritmoRange" min="0" max="10000" step="500" value="0" oninput="ritmoMover()" aria-describedby="ritmoOut">
+          <input type="range" id="ritmoRange" min="0" max="10000" step="10" value="0" data-paso="500" oninput="ritmoMover()" onchange="ritmoSoltar()" onpointerdown="cancelAnimationFrame(ritmoAnim)" onkeydown="ritmoTecla(event)" aria-describedby="ritmoOut">
         </div>
         <div class="ritmo-out" id="ritmoOut">Mueve la barra para ver cuánto se adelanta tu meta.</div>
       </div>
@@ -3463,7 +3469,7 @@ table.trk.compact tr.yr-pleg .yr-cal{display:none;}
     <div class="ft-line"><strong>Autor:</strong> Carlos Jorge</div>
     <div class="ft-line"><strong>Correo:</strong> <a href="mailto:carlosgraph7@gmail.com">carlosgraph7@gmail.com</a></div>
     <div class="ft-line">Santiago, R.D.</div>
-    <div class="ft-line ft-ver">Versión 10.9</div>
+    <div class="ft-line ft-ver">Versión 10.10</div>
   </footer>
 </div>
 
@@ -6790,6 +6796,26 @@ function ritmoChipHtml(diff){
 /* v10.8: al arrastrar la barra se recalcula como máximo una vez por cuadro de pantalla */
 let ritmoRaf=0,ritmoSt=null;
 function ritmoMover(){if(ritmoRaf)return;ritmoRaf=requestAnimationFrame(()=>{ritmoRaf=0;ritmoRender(true);});}
+/* v10.10: el punto se mueve libre y suave; el monto usado es el redondo más cercano (pasos de 500, 1,000…) */
+function ritmoMonto(){const rg=document.getElementById('ritmoRange');const p=+rg.dataset.paso||1;return Math.min(Math.round((+rg.value||0)/p)*p,+rg.max||0);}
+let ritmoAnim=0;
+function ritmoIr(dest,ms){
+  const rg=document.getElementById('ritmoRange');cancelAnimationFrame(ritmoAnim);
+  const ini=+rg.value,dif=dest-ini;if(Math.abs(dif)<1e-6){rg.value=dest;ritmoMover();return;}
+  let red=false;try{red=matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
+  if(red){rg.value=dest;ritmoMover();return;}
+  const t0=performance.now(),dur=ms||220;
+  (function paso(t){const k=Math.min((t-t0)/dur,1),e=1-Math.pow(1-k,3);rg.value=ini+dif*e;ritmoRender(true);if(k<1)ritmoAnim=requestAnimationFrame(paso);})(t0);
+}
+/* al soltar, el punto se desliza hasta el monto redondo que se está mostrando */
+function ritmoSoltar(){ritmoIr(ritmoMonto(),220);}
+/* con el teclado, cada flecha avanza un paso redondo */
+function ritmoTecla(ev){
+  const rg=ev.target,p=+rg.dataset.paso||1,max=+rg.max||0,v=ritmoMonto();let n=null;
+  if(ev.key==='ArrowRight'||ev.key==='ArrowUp')n=v+p;else if(ev.key==='ArrowLeft'||ev.key==='ArrowDown')n=v-p;
+  else if(ev.key==='PageUp')n=v+p*5;else if(ev.key==='PageDown')n=v-p*5;else if(ev.key==='Home')n=0;else if(ev.key==='End')n=max;
+  if(n==null)return;ev.preventDefault();ritmoIr(Math.max(0,Math.min(max,n)),160);
+}
 /* ancho fijo del monto: el del valor más largo posible de la barra, para que nunca cambie al moverla */
 function ritmoAnchoMonto(S,max){
   const o=document.getElementById('ritmoExtra');if(!o)return;
@@ -6817,12 +6843,12 @@ function ritmoRender(soloSlider){
     const tope=Math.max(st.aObj,st.avgAp,st.mon==='USD'?100:1000);
     const paso=st.mon==='USD'?(tope>2000?100:25):(tope>40000?2000:tope>10000?1000:500);
     const max=Math.ceil(tope/paso)*paso;
-    if(+rg.max!==max||+rg.step!==paso){rg.max=max;rg.step=paso;if(+rg.value>max)rg.value=0;}
+    if(+rg.max!==max||+rg.dataset.paso!==paso){rg.max=max;rg.dataset.paso=paso;rg.step=paso/50;if(+rg.value>max)rg.value=0;}
     si.hidden=!!e.reached;
     if(!si.hidden)ritmoAnchoMonto(S,max);
   }
   if(e.reached)return;
-  const extra=+document.getElementById('ritmoRange').value||0;
+  const extra=ritmoMonto();
   document.getElementById('ritmoExtra').textContent=`+ ${S} ${fmt(extra)}/mes`;
   const out=document.getElementById('ritmoOut');
   if(!extra){out.textContent='Mueve la barra para ver cuánto se adelanta tu meta.';return;}

@@ -15,7 +15,7 @@ try{if(localStorage.getItem('cjm_lock')==='1'){const t=+localStorage.getItem('cj
 <meta name="apple-mobile-web-app-title" content="CJ Metas">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIj48cG9seWdvbiBwb2ludHM9IjYsMTA0IDQyLDU2IDc4LDEwNCIgZmlsbD0iIzVEQjQ5MSIvPjxwb2x5Z29uIHBvaW50cz0iMzgsMTA0IDc4LDMwIDExOCwxMDQiIGZpbGw9IiM4Qzc0REIiLz48cmVjdCB4PSI3NCIgeT0iNCIgd2lkdGg9IjgiIGhlaWdodD0iMjgiIHJ4PSI0IiBmaWxsPSIjMkIyNjQ1Ii8+PHBvbHlnb24gcG9pbnRzPSI4Miw1IDEwOCwxNiA4MiwyNyIgZmlsbD0iI0UzQjE1RiIvPjwvc3ZnPg==">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<title>CJ Metas v10.4 — Ahorro e inversión</title>
+<title>CJ Metas v10.5 — Ahorro e inversión</title>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/xlsx-js-style@1.2.0/dist/xlsx.bundle.js"></script>
 <style>
@@ -2973,6 +2973,21 @@ html.bloqueado .lock-scr[hidden]{display:flex!important;} /* si algo falla, la p
 .anio-it b{display:block;font-size:16px;font-weight:800;overflow-wrap:anywhere;}
 .anio-it span{display:block;font-size:11.5px;opacity:.85;}
 body.privado .anio-val{filter:blur(7px);}
+/* ═══ v10.5 · Registro mensual: años terminados plegables ═══ */
+#trkBody tr.yr-oculto{display:none;}
+table.trk tbody tr.yr-pleg{cursor:pointer;-webkit-tap-highlight-color:transparent;}
+table.trk tbody tr.yr-pleg:focus-visible{outline:3px solid var(--accent,#5B5FC7);outline-offset:-3px;}
+.yr-tg{display:inline-block;width:0;height:0;margin-right:7px;vertical-align:middle;
+  border-left:5px solid transparent;border-right:5px solid transparent;border-top:6px solid currentColor;
+  transition:transform .25s ease;}
+tr.yr-pleg.plegado .yr-tg{transform:rotate(-90deg);}
+.trk-pleg-nota{font-size:12px;line-height:1.45;color:var(--text-mid);margin:4px 0 10px;overflow-wrap:anywhere;}
+.trk-pleg-nota[hidden]{display:none!important;}
+@media (prefers-reduced-motion:reduce){.yr-tg{transition:none;}}
+@media print{
+  #trkBody tr.yr-oculto{display:table-row!important;}
+  .yr-tg,.trk-pleg-nota{display:none!important;}
+}
 </style>
 </head>
 <body data-page="res">
@@ -3020,7 +3035,7 @@ body.privado .anio-val{filter:blur(7px);}
     <div class="hero-chips fi">
       <span class="chip green">🧭 Resumen general</span>
       <span class="chip">Todos tus planes en una sola vista</span>
-      <span class="chip">Versión 10.4</span>
+      <span class="chip">Versión 10.5</span>
     </div>
     <div class="hero-title-row fi2"><h1 class="hero-title">Resumen <span class="hl">General</span></h1><img class="hero-logo" alt="Logo CJ Metas" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIj48cmVjdCB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgcng9IjI4LjgiIGZpbGw9IiNGMUVDRkMiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNC44MjkgMTkuMjAwKSBzY2FsZSgwLjcyODYpIj48Y2lyY2xlIGN4PSIyNCIgY3k9IjM0IiByPSIxMSIgZmlsbD0iI0VEQzI3QyIvPjxjaXJjbGUgY3g9IjI0IiBjeT0iMzQiIHI9IjciIGZpbGw9IiNGOEU3QzIiLz48cG9seWdvbiBwb2ludHM9IjYsMTA0IDQyLDU2IDc4LDEwNCIgZmlsbD0iIzdDQzZBQSIvPjxwb2x5Z29uIHBvaW50cz0iMzgsMTA0IDc4LDMwIDExOCwxMDQiIGZpbGw9IiNDOEI5RjIiLz48cG9seWdvbiBwb2ludHM9Ijc4LDMwIDExOCwxMDQgOTIsMTA0IiBmaWxsPSIjQTQ4RkUzIi8+PHJlY3QgeD0iNzYuNSIgeT0iOCIgd2lkdGg9IjMiIGhlaWdodD0iMjQiIHJ4PSIxLjUiIGZpbGw9IiMyQjI2NDUiLz48cG9seWdvbiBwb2ludHM9Ijc5LjUsOSAxMDEsMTUuNSA3OS41LDIyIiBmaWxsPSIjRURDMjdDIi8+PC9nPjwvc3ZnPg=="></div>
     <p class="hero-sub fi3">Cuánto has aportado, cuánto has ganado y qué tan cerca estás de cada meta, calculado con lo que has registrado en tus planes.</p>
@@ -3069,7 +3084,7 @@ body.privado .anio-val{filter:blur(7px);}
     <div class="ft-line"><strong>Autor:</strong> Carlos Jorge</div>
     <div class="ft-line"><strong>Correo:</strong> <a href="mailto:carlosgraph7@gmail.com">carlosgraph7@gmail.com</a></div>
     <div class="ft-line">Santiago, R.D.</div>
-    <div class="ft-line ft-ver">Versión 10.4</div>
+    <div class="ft-line ft-ver">Versión 10.5</div>
   </footer>
 </div>
 
@@ -3224,7 +3239,7 @@ body.privado .anio-val{filter:blur(7px);}
     <div class="ft-line"><strong>Autor:</strong> Carlos Jorge</div>
     <div class="ft-line"><strong>Correo:</strong> <a href="mailto:carlosgraph7@gmail.com">carlosgraph7@gmail.com</a></div>
     <div class="ft-line">Santiago, R.D.</div>
-    <div class="ft-line ft-ver">Versión 10.4</div>
+    <div class="ft-line ft-ver">Versión 10.5</div>
   </footer>
 </div>
 
@@ -3351,6 +3366,7 @@ body.privado .anio-val{filter:blur(7px);}
       <p class="reg-sub"><strong>Rend. anualizado</strong> = ganancia del mes ÷ saldo inicial × 12 (la misma tasa anual con que se compara tu rendimiento proyectado). Completa los campos <strong style="color:var(--gold)">Aporte Real</strong> y <strong style="color:var(--teal)">Ganancia del Mes</strong> — los demás se calculan automáticamente y se guardan.</p>
     </div>
     <button class="btn-sec trk-toggle" id="trkToggle" onclick="toggleTrkCompact()">↔ Ver todas las columnas</button>
+    <p class="trk-pleg-nota" id="trkPlegNota" hidden>📆 Los años ya terminados se muestran plegados. Toca la fila de un año para ver u ocultar sus meses.</p>
     <div class="tbl-scroll" id="trkScroll">
       <table class="trk" id="trkTbl">
         <thead><tr>
@@ -3395,7 +3411,7 @@ body.privado .anio-val{filter:blur(7px);}
     <div class="ft-line"><strong>Autor:</strong> Carlos Jorge</div>
     <div class="ft-line"><strong>Correo:</strong> <a href="mailto:carlosgraph7@gmail.com">carlosgraph7@gmail.com</a></div>
     <div class="ft-line">Santiago, R.D.</div>
-    <div class="ft-line ft-ver">Versión 10.4</div>
+    <div class="ft-line ft-ver">Versión 10.5</div>
   </footer>
 </div>
 
@@ -4563,7 +4579,7 @@ function buildTable(){
       tr.classList.add('filled');
       if(isDown) tr.classList.add('filled-down');
     }
-    tr.setAttribute('data-key',key);
+    tr.setAttribute('data-key',key);tr.dataset.yr=String(d.getFullYear());
     if(m>cutIdx){tr.classList.add('trk-fut');nFut++;}
     // Build the growth cell HTML
     const growthHTML=(()=>{
@@ -4616,15 +4632,49 @@ function buildTable(){
       else if(yGrowth>0){yGrowthCell=`<span class="yr-growth-up">▲ +${yGrowth.toFixed(2)}%</span>`;}
       else if(yGrowth<0){yGrowthCell=`<span class="yr-growth-down">▼ ${yGrowth.toFixed(2)}%</span>`;}
       else{yGrowthCell='<span class="yr-growth-zero">0.00%</span>';}
-      const ys=document.createElement('tr');ys.className='yr-sum';if(yStart>cutIdx)ys.classList.add('trk-fut');
-      ys.innerHTML=`<td style="font-family:var(--fmono);font-size:10.5px;white-space:nowrap;letter-spacing:.5px">📆&nbsp;<span class="yr-word">Resumen&nbsp;</span>${yr}</td><td></td><td style="text-align:right;font-family:var(--fmono)">${yAR!==0?fmt(yAR):'—'}</td><td></td><td></td><td style="text-align:right;font-family:var(--fmono)">${yGn!==0?fmt(yGn):'—'}</td><td></td><td style="text-align:right;font-weight:700;font-family:var(--fmono)">${ySF!=null?fmt(ySF):'—'}</td><td style="text-align:right;font-family:var(--fmono)">${yGrowthCell}</td>`;
+      const ys=document.createElement('tr');ys.className='yr-sum';if(yStart>cutIdx)ys.classList.add('trk-fut');ys.dataset.yr=String(yr);
+      const yrFin=yr<_hoy.getFullYear(); // v10.5: año terminado → se puede plegar
+      ys.innerHTML=`<td style="font-family:var(--fmono);font-size:10.5px;white-space:nowrap;letter-spacing:.5px">${yrFin?'<span class="yr-tg" aria-hidden="true"></span>':''}📆&nbsp;<span class="yr-word">Resumen&nbsp;</span>${yr}</td><td></td><td style="text-align:right;font-family:var(--fmono)">${yAR!==0?fmt(yAR):'—'}</td><td></td><td></td><td style="text-align:right;font-family:var(--fmono)">${yGn!==0?fmt(yGn):'—'}</td><td></td><td style="text-align:right;font-weight:700;font-family:var(--fmono)">${ySF!=null?fmt(ySF):'—'}</td><td style="text-align:right;font-family:var(--fmono)">${yGrowthCell}</td>`;
+      if(yrFin){ys.classList.add('yr-pleg');ys.tabIndex=0;ys.setAttribute('role','button');
+        ys.onclick=()=>plegToggle(yr,ys);ys.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();plegToggle(yr,ys);}};}
       tb.appendChild(ys);
       yGroup=[];
     }
   }
   trkCutUI(nFut);
+  plegAplicar();
   updateSummary();
   drawPlanCharts();
+}
+
+/* v10.5 · Años terminados plegados: se guarda por plan qué años abriste o cerraste (clave nueva 'trkPleg_pN').
+   Si nunca lo tocaste, un año terminado empieza plegado. El PDF siempre muestra todos los meses. */
+function plegLeer(){try{return JSON.parse(localStorage.getItem(lsKey('trkPleg_p'+currentPlan))||'{}')||{};}catch(e){return {};}}
+function plegEsta(yr,o){o=o||plegLeer();return o[yr]==null?true:!!o[yr];}
+function plegAplicar(){
+  const o=plegLeer();let n=0;
+  document.querySelectorAll('#trkBody tr.yr-pleg').forEach(ys=>{
+    const yr=ys.dataset.yr,c=plegEsta(yr,o);n++;
+    ys.classList.toggle('plegado',c);ys.setAttribute('aria-expanded',c?'false':'true');
+    const k=document.querySelectorAll('#trkBody tr[data-key][data-yr="'+yr+'"]').length;
+    ys.title=(c?'Mostrar':'Ocultar')+' los '+k+' meses de '+yr;ys.setAttribute('aria-label',ys.title);
+    document.querySelectorAll('#trkBody tr[data-key][data-yr="'+yr+'"]').forEach(tr=>tr.classList.toggle('yr-oculto',c));
+  });
+  const nota=document.getElementById('trkPlegNota');if(nota)nota.hidden=!n;
+}
+function plegToggle(yr,ys){
+  const o=plegLeer();o[yr]=!plegEsta(yr,o);
+  try{localStorage.setItem(lsKey('trkPleg_p'+currentPlan),JSON.stringify(o));}catch(e){}
+  // la fila del año se queda en el mismo sitio de la pantalla (no salta)
+  const antes=ys?ys.getBoundingClientRect().top:0;
+  plegAplicar();
+  if(ys){const dif=ys.getBoundingClientRect().top-antes;if(dif){try{window.scrollBy({top:dif,behavior:'instant'});}catch(e){window.scrollBy(0,dif);}}}
+}
+function plegAbrirMes(key){
+  const tr=document.querySelector('#trkBody tr[data-key="'+key+'"]');
+  if(!tr||!tr.classList.contains('yr-oculto'))return;
+  const o=plegLeer();o[tr.dataset.yr]=false;try{localStorage.setItem(lsKey('trkPleg_p'+currentPlan),JSON.stringify(o));}catch(e){}
+  plegAplicar();
 }
 
 /* v7.0 · D: tabla corta (hasta el próximo mes) o completa */
@@ -5957,6 +6007,7 @@ function goPlanMonth(n,key,field){
     const tr=document.querySelector('#trkBody tr[data-key="'+key+'"]');
     if(!tr)return;
     if(tr.classList.contains('trk-fut')&&!trkAllOn())toggleTrkAll();
+    plegAbrirMes(key);
     tr.scrollIntoView({block:'center',behavior:'smooth'});
     const inp=tr.querySelector('input[data-field="'+(field||'ap')+'"]');
     if(inp)setTimeout(()=>{try{inp.focus({preventScroll:true});}catch(e){inp.focus();}},400);

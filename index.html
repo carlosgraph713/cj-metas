@@ -15,7 +15,7 @@ try{if(localStorage.getItem('cjm_lock')==='1'){const t=+localStorage.getItem('cj
 <meta name="apple-mobile-web-app-title" content="CJ Metas">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIj48cG9seWdvbiBwb2ludHM9IjYsMTA0IDQyLDU2IDc4LDEwNCIgZmlsbD0iIzVEQjQ5MSIvPjxwb2x5Z29uIHBvaW50cz0iMzgsMTA0IDc4LDMwIDExOCwxMDQiIGZpbGw9IiM4Qzc0REIiLz48cmVjdCB4PSI3NCIgeT0iNCIgd2lkdGg9IjgiIGhlaWdodD0iMjgiIHJ4PSI0IiBmaWxsPSIjMkIyNjQ1Ii8+PHBvbHlnb24gcG9pbnRzPSI4Miw1IDEwOCwxNiA4MiwyNyIgZmlsbD0iI0UzQjE1RiIvPjwvc3ZnPg==">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<title>CJ Metas v10.8 — Ahorro e inversión</title>
+<title>CJ Metas v10.9 — Ahorro e inversión</title>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/xlsx-js-style@1.2.0/dist/xlsx.bundle.js"></script>
 <style>
@@ -2998,6 +2998,45 @@ table.trk.compact tr.yr-pleg .yr-cal{display:none;}
   #trkBody tr.yr-oculto{display:table-row!important;}
   .yr-tg,.trk-pleg-nota{display:none!important;}
 }
+/* ═══ v10.9 · Logros alcanzados: halo que respira + un destello de luz que cruza despacio ═══
+   Solo en los logros ya conseguidos. El de 100 % brilla en dorado. Se detiene con "reducir movimiento" y no sale en el PDF. */
+.hito.ok{position:relative;isolation:isolate;overflow:hidden;
+  animation:hitoHalo 3.4s ease-in-out infinite;}
+.hito.ok::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;pointer-events:none;
+  background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.75) 50%,transparent 70%);
+  background-size:260% 100%;background-position:130% 0;animation:hitoLuz 5.5s ease-in-out infinite;}
+.hito-ico{display:inline-block;animation:hitoIco 3.4s ease-in-out infinite;}
+.hito.ok:nth-child(2),.hito.ok:nth-child(2)::before,.hito.ok:nth-child(2) .hito-ico{animation-delay:.45s;}
+.hito.ok:nth-child(3),.hito.ok:nth-child(3)::before,.hito.ok:nth-child(3) .hito-ico{animation-delay:.9s;}
+.hito.ok:nth-child(4),.hito.ok:nth-child(4)::before,.hito.ok:nth-child(4) .hito-ico{animation-delay:1.35s;}
+.hito.ok.oro{border-color:rgba(200,140,30,.55);color:var(--gold);background:var(--gold-bg);animation-name:hitoHaloOro;}
+@keyframes hitoHalo{
+  0%,100%{box-shadow:0 0 0 0 rgba(46,158,125,0),0 0 0 0 rgba(124,198,170,0);}
+  50%{box-shadow:0 0 0 3px rgba(46,158,125,.13),0 0 16px 2px rgba(124,198,170,.55);}
+}
+@keyframes hitoHaloOro{
+  0%,100%{box-shadow:0 0 0 0 rgba(237,194,124,0),0 0 0 0 rgba(237,194,124,0);}
+  50%{box-shadow:0 0 0 3px rgba(237,194,124,.22),0 0 18px 3px rgba(237,194,124,.65);}
+}
+@keyframes hitoLuz{0%,55%{background-position:130% 0;}100%{background-position:-30% 0;}}
+@keyframes hitoIco{0%,100%{transform:scale(1);}50%{transform:scale(1.18);}}
+[data-theme="dark"] .hito.ok::before{background-image:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.22) 50%,transparent 70%);}
+[data-theme="dark"] .hito.ok{animation-name:hitoHaloD;}
+[data-theme="dark"] .hito.ok.oro{border-color:rgba(255,210,122,.5);animation-name:hitoHaloOroD;}
+@keyframes hitoHaloD{
+  0%,100%{box-shadow:0 0 0 0 rgba(143,221,196,0),0 0 0 0 rgba(143,221,196,0);}
+  50%{box-shadow:0 0 0 3px rgba(143,221,196,.16),0 0 16px 2px rgba(143,221,196,.38);}
+}
+@keyframes hitoHaloOroD{
+  0%,100%{box-shadow:0 0 0 0 rgba(255,210,122,0),0 0 0 0 rgba(255,210,122,0);}
+  50%{box-shadow:0 0 0 3px rgba(255,210,122,.16),0 0 18px 3px rgba(255,210,122,.42);}
+}
+@media (prefers-reduced-motion:reduce){
+  .hito.ok,.hito.ok::before,.hito-ico{animation:none!important;}
+  .hito.ok{box-shadow:0 0 0 2px rgba(46,158,125,.14),0 0 10px rgba(124,198,170,.4);}
+  .hito.ok.oro{box-shadow:0 0 0 2px rgba(237,194,124,.2),0 0 10px rgba(237,194,124,.5);}
+}
+@media print{.hito.ok,.hito.ok::before,.hito-ico{animation:none!important;box-shadow:none!important;}.hito.ok::before{display:none;}}
 </style>
 </head>
 <body data-page="res">
@@ -3045,7 +3084,7 @@ table.trk.compact tr.yr-pleg .yr-cal{display:none;}
     <div class="hero-chips fi">
       <span class="chip green">🧭 Resumen general</span>
       <span class="chip">Todos tus planes en una sola vista</span>
-      <span class="chip">Versión 10.8</span>
+      <span class="chip">Versión 10.9</span>
     </div>
     <div class="hero-title-row fi2"><h1 class="hero-title">Resumen <span class="hl">General</span></h1><img class="hero-logo" alt="Logo CJ Metas" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIj48cmVjdCB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgcng9IjI4LjgiIGZpbGw9IiNGMUVDRkMiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNC44MjkgMTkuMjAwKSBzY2FsZSgwLjcyODYpIj48Y2lyY2xlIGN4PSIyNCIgY3k9IjM0IiByPSIxMSIgZmlsbD0iI0VEQzI3QyIvPjxjaXJjbGUgY3g9IjI0IiBjeT0iMzQiIHI9IjciIGZpbGw9IiNGOEU3QzIiLz48cG9seWdvbiBwb2ludHM9IjYsMTA0IDQyLDU2IDc4LDEwNCIgZmlsbD0iIzdDQzZBQSIvPjxwb2x5Z29uIHBvaW50cz0iMzgsMTA0IDc4LDMwIDExOCwxMDQiIGZpbGw9IiNDOEI5RjIiLz48cG9seWdvbiBwb2ludHM9Ijc4LDMwIDExOCwxMDQgOTIsMTA0IiBmaWxsPSIjQTQ4RkUzIi8+PHJlY3QgeD0iNzYuNSIgeT0iOCIgd2lkdGg9IjMiIGhlaWdodD0iMjQiIHJ4PSIxLjUiIGZpbGw9IiMyQjI2NDUiLz48cG9seWdvbiBwb2ludHM9Ijc5LjUsOSAxMDEsMTUuNSA3OS41LDIyIiBmaWxsPSIjRURDMjdDIi8+PC9nPjwvc3ZnPg=="></div>
     <p class="hero-sub fi3">Cuánto has aportado, cuánto has ganado y qué tan cerca estás de cada meta, calculado con lo que has registrado en tus planes.</p>
@@ -3094,7 +3133,7 @@ table.trk.compact tr.yr-pleg .yr-cal{display:none;}
     <div class="ft-line"><strong>Autor:</strong> Carlos Jorge</div>
     <div class="ft-line"><strong>Correo:</strong> <a href="mailto:carlosgraph7@gmail.com">carlosgraph7@gmail.com</a></div>
     <div class="ft-line">Santiago, R.D.</div>
-    <div class="ft-line ft-ver">Versión 10.8</div>
+    <div class="ft-line ft-ver">Versión 10.9</div>
   </footer>
 </div>
 
@@ -3249,7 +3288,7 @@ table.trk.compact tr.yr-pleg .yr-cal{display:none;}
     <div class="ft-line"><strong>Autor:</strong> Carlos Jorge</div>
     <div class="ft-line"><strong>Correo:</strong> <a href="mailto:carlosgraph7@gmail.com">carlosgraph7@gmail.com</a></div>
     <div class="ft-line">Santiago, R.D.</div>
-    <div class="ft-line ft-ver">Versión 10.8</div>
+    <div class="ft-line ft-ver">Versión 10.9</div>
   </footer>
 </div>
 
@@ -3424,7 +3463,7 @@ table.trk.compact tr.yr-pleg .yr-cal{display:none;}
     <div class="ft-line"><strong>Autor:</strong> Carlos Jorge</div>
     <div class="ft-line"><strong>Correo:</strong> <a href="mailto:carlosgraph7@gmail.com">carlosgraph7@gmail.com</a></div>
     <div class="ft-line">Santiago, R.D.</div>
-    <div class="ft-line ft-ver">Versión 10.8</div>
+    <div class="ft-line ft-ver">Versión 10.9</div>
   </footer>
 </div>
 
@@ -7074,7 +7113,7 @@ function hitosRevisar(silencioso){
 function hitosHtml(n){
   const c=cfgLeer(n),h=c.hitos||{};
   return HITOS.map(x=>{const ok=!!h[x];const f=ok&&h[x]!=='antes'?resLbl(h[x].slice(0,7),true):'';
-    return `<span class="hito${ok?' ok':''}" title="${ok?('Logrado'+(f?' en '+f:'')):'Todavía no'}">${x===100?'🏆':ok?'⭐':'☆'} ${x} %</span>`;}).join('');
+    return `<span class="hito${ok?' ok':''}${ok&&x===100?' oro':''}" title="${ok?('Logrado'+(f?' en '+f:'')):'Todavía no'}"><span class="hito-ico" aria-hidden="true">${x===100?'🏆':ok?'⭐':'☆'}</span> ${x} %</span>`;}).join('');
 }
 function confeti(){
   try{if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;}catch(e){}

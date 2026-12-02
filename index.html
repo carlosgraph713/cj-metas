@@ -4,7 +4,8 @@
 <meta charset="UTF-8">
 <script>
 /* v10.1: si el bloqueo está activo, la app se oculta antes de dibujarse (evita ver los montos un instante) */
-try{if(localStorage.getItem('cjm_lock')==='1')document.documentElement.classList.add('bloqueado');}catch(e){}
+/* v10.4: si la desbloqueaste hace menos de 5 minutos (aunque el teléfono haya cerrado la app), no se vuelve a bloquear */
+try{if(localStorage.getItem('cjm_lock')==='1'){const t=+localStorage.getItem('cjm_lock_t')||0,d=Date.now()-t;if(!(t&&d>=0&&d<300000))document.documentElement.classList.add('bloqueado');}}catch(e){}
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <!-- v5.3: app instalable (PWA). Si el archivo se abre suelto desde una carpeta, estas líneas simplemente se ignoran. -->
@@ -14,7 +15,7 @@ try{if(localStorage.getItem('cjm_lock')==='1')document.documentElement.classList
 <meta name="apple-mobile-web-app-title" content="CJ Metas">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIj48cG9seWdvbiBwb2ludHM9IjYsMTA0IDQyLDU2IDc4LDEwNCIgZmlsbD0iIzVEQjQ5MSIvPjxwb2x5Z29uIHBvaW50cz0iMzgsMTA0IDc4LDMwIDExOCwxMDQiIGZpbGw9IiM4Qzc0REIiLz48cmVjdCB4PSI3NCIgeT0iNCIgd2lkdGg9IjgiIGhlaWdodD0iMjgiIHJ4PSI0IiBmaWxsPSIjMkIyNjQ1Ii8+PHBvbHlnb24gcG9pbnRzPSI4Miw1IDEwOCwxNiA4MiwyNyIgZmlsbD0iI0UzQjE1RiIvPjwvc3ZnPg==">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<title>CJ Metas v10.3 — Ahorro e inversión</title>
+<title>CJ Metas v10.4 — Ahorro e inversión</title>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/xlsx-js-style@1.2.0/dist/xlsx.bundle.js"></script>
 <style>
@@ -3019,7 +3020,7 @@ body.privado .anio-val{filter:blur(7px);}
     <div class="hero-chips fi">
       <span class="chip green">🧭 Resumen general</span>
       <span class="chip">Todos tus planes en una sola vista</span>
-      <span class="chip">Versión 10.3</span>
+      <span class="chip">Versión 10.4</span>
     </div>
     <div class="hero-title-row fi2"><h1 class="hero-title">Resumen <span class="hl">General</span></h1><img class="hero-logo" alt="Logo CJ Metas" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIj48cmVjdCB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgcng9IjI4LjgiIGZpbGw9IiNGMUVDRkMiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNC44MjkgMTkuMjAwKSBzY2FsZSgwLjcyODYpIj48Y2lyY2xlIGN4PSIyNCIgY3k9IjM0IiByPSIxMSIgZmlsbD0iI0VEQzI3QyIvPjxjaXJjbGUgY3g9IjI0IiBjeT0iMzQiIHI9IjciIGZpbGw9IiNGOEU3QzIiLz48cG9seWdvbiBwb2ludHM9IjYsMTA0IDQyLDU2IDc4LDEwNCIgZmlsbD0iIzdDQzZBQSIvPjxwb2x5Z29uIHBvaW50cz0iMzgsMTA0IDc4LDMwIDExOCwxMDQiIGZpbGw9IiNDOEI5RjIiLz48cG9seWdvbiBwb2ludHM9Ijc4LDMwIDExOCwxMDQgOTIsMTA0IiBmaWxsPSIjQTQ4RkUzIi8+PHJlY3QgeD0iNzYuNSIgeT0iOCIgd2lkdGg9IjMiIGhlaWdodD0iMjQiIHJ4PSIxLjUiIGZpbGw9IiMyQjI2NDUiLz48cG9seWdvbiBwb2ludHM9Ijc5LjUsOSAxMDEsMTUuNSA3OS41LDIyIiBmaWxsPSIjRURDMjdDIi8+PC9nPjwvc3ZnPg=="></div>
     <p class="hero-sub fi3">Cuánto has aportado, cuánto has ganado y qué tan cerca estás de cada meta, calculado con lo que has registrado en tus planes.</p>
@@ -3068,7 +3069,7 @@ body.privado .anio-val{filter:blur(7px);}
     <div class="ft-line"><strong>Autor:</strong> Carlos Jorge</div>
     <div class="ft-line"><strong>Correo:</strong> <a href="mailto:carlosgraph7@gmail.com">carlosgraph7@gmail.com</a></div>
     <div class="ft-line">Santiago, R.D.</div>
-    <div class="ft-line ft-ver">Versión 10.3</div>
+    <div class="ft-line ft-ver">Versión 10.4</div>
   </footer>
 </div>
 
@@ -3223,7 +3224,7 @@ body.privado .anio-val{filter:blur(7px);}
     <div class="ft-line"><strong>Autor:</strong> Carlos Jorge</div>
     <div class="ft-line"><strong>Correo:</strong> <a href="mailto:carlosgraph7@gmail.com">carlosgraph7@gmail.com</a></div>
     <div class="ft-line">Santiago, R.D.</div>
-    <div class="ft-line ft-ver">Versión 10.3</div>
+    <div class="ft-line ft-ver">Versión 10.4</div>
   </footer>
 </div>
 
@@ -3394,7 +3395,7 @@ body.privado .anio-val{filter:blur(7px);}
     <div class="ft-line"><strong>Autor:</strong> Carlos Jorge</div>
     <div class="ft-line"><strong>Correo:</strong> <a href="mailto:carlosgraph7@gmail.com">carlosgraph7@gmail.com</a></div>
     <div class="ft-line">Santiago, R.D.</div>
-    <div class="ft-line ft-ver">Versión 10.3</div>
+    <div class="ft-line ft-ver">Versión 10.4</div>
   </footer>
 </div>
 
@@ -3475,7 +3476,7 @@ body.privado .anio-val{filter:blur(7px);}
   <div class="cat-modal lock-cfg" role="dialog" aria-modal="true" aria-labelledby="lockCfgT">
     <h3 id="lockCfgT">🔒 Bloqueo de la app</h3>
     <div id="lockPaso1">
-      <p class="qr-hint">Elige un PIN de 4 a 6 números. Se pedirá cada vez que abras la app o vuelvas a ella después de un minuto.</p>
+      <p class="qr-hint">Elige un PIN de 4 a 6 números. Se pedirá al abrir la app o al volver a ella después de 5 minutos fuera.</p>
       <div class="qr-two">
         <div class="fl"><label for="lockN1">PIN nuevo</label><input type="password" inputmode="numeric" pattern="[0-9]*" maxlength="6" id="lockN1" autocomplete="new-password"></div>
         <div class="fl"><label for="lockN2">Repite el PIN</label><input type="password" inputmode="numeric" pattern="[0-9]*" maxlength="6" id="lockN2" autocomplete="new-password" onkeydown="if(event.key==='Enter')lockGuardarPin()"></div>
@@ -6772,6 +6773,7 @@ function lockMostrar(){
   const c=lockCfg();if(!c)return;
   const s=document.getElementById('lockScr');
   document.documentElement.classList.add('bloqueado');s.hidden=false;
+  try{localStorage.removeItem('cjm_lock_t');}catch(e){}
   lockRescateVer(false);
   const p=document.getElementById('lockPin');p.value='';p.maxLength=c.n||6;
   document.getElementById('lockMsg').textContent='';
@@ -6783,6 +6785,7 @@ function lockAbrir(){
   document.documentElement.classList.remove('bloqueado');
   document.getElementById('lockScr').hidden=true;
   lockFallos=0;
+  try{if(lockCfg())localStorage.setItem('cjm_lock_t',String(Date.now()));}catch(e){}
   try{drawPlanCharts();}catch(e){}
 }
 async function lockProbar(){
@@ -6819,7 +6822,7 @@ async function lockRescate(){
   }else{lockFallos++;if(lockFallos>=5){lockEsperaHasta=Date.now()+30000;lockFallos=0;}m.textContent='Ese código no coincide.';}
 }
 function lockDesactivar(){
-  try{localStorage.removeItem(lsKey('lock'));localStorage.removeItem('cjm_lock');}catch(e){}
+  try{localStorage.removeItem(lsKey('lock'));localStorage.removeItem('cjm_lock');localStorage.removeItem('cjm_lock_t');}catch(e){}
   lockUI();
 }
 function lockQuitar(){
@@ -6877,15 +6880,24 @@ async function lockActivar(){
   showPlanToast('🔒 Bloqueo activado'+(lockCfgUsaBio()?' con PIN y huella':' con PIN'));
 }
 function lockCfgUsaBio(){const c=lockCfg();return !!(c&&c.cred);}
-/* Se bloquea al abrir la app y al volver a ella después de 1 minuto fuera */
+/* v10.4: se bloquea al abrir la app y al volver a ella después de 5 minutos fuera (antes 1).
+   La hora del último uso desbloqueado se guarda en 'cjm_lock_t': así, si el teléfono cerró la app
+   para ahorrar memoria y la abres antes de 5 minutos, no vuelve a pedir el PIN. */
+const LOCK_MS=5*60*1000;
+function lockAbierto(){const s=document.getElementById('lockScr');return !s||s.hidden;}
+function lockMarcar(){if(!lockCfg()||!lockAbierto())return;try{localStorage.setItem('cjm_lock_t',String(Date.now()));}catch(e){}}
+function lockReciente(){try{const t=+localStorage.getItem('cjm_lock_t')||0,d=Date.now()-t;return !!t&&d>=0&&d<LOCK_MS;}catch(e){return false;}}
 document.addEventListener('visibilitychange',()=>{
   if(!lockCfg())return;
-  if(document.hidden)lockSalida=Date.now();
-  else if(lockSalida&&Date.now()-lockSalida>60000&&document.getElementById('lockScr').hidden)lockMostrar();
+  if(document.hidden){lockSalida=Date.now();lockMarcar();}
+  else if(lockSalida&&Date.now()-lockSalida>LOCK_MS&&lockAbierto())lockMostrar();
 });
+window.addEventListener('pagehide',lockMarcar);
+setInterval(()=>{if(!document.hidden)lockMarcar();},30000);
 (function(){
   try{
-    if(lockCfg())lockMostrar();
+    if(lockCfg()&&!lockReciente())lockMostrar();
+    else if(lockCfg()){document.documentElement.classList.remove('bloqueado');lockMarcar();}
     else{document.documentElement.classList.remove('bloqueado');try{localStorage.removeItem('cjm_lock');}catch(e){}}
   }catch(e){document.documentElement.classList.remove('bloqueado');}
   lockUI();

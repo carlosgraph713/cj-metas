@@ -10,8 +10,64 @@
   "background_color": "#F1ECFC",
   "theme_color": "#E9E7F3",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Registrar mes",
+      "short_name": "Registrar",
+      "description": "Anotar el aporte y la ganancia del mes",
+      "url": "./index.html?accion=registrar",
+      "icons": [
+        {
+          "src": "sc-registrar.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Ver resumen",
+      "short_name": "Resumen",
+      "description": "Tu patrimonio y tus metas",
+      "url": "./index.html?accion=resumen",
+      "icons": [
+        {
+          "src": "sc-resumen.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Mis planes",
+      "short_name": "Planes",
+      "description": "Registro mensual de cada plan",
+      "url": "./index.html?accion=planes",
+      "icons": [
+        {
+          "src": "sc-planes.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    }
   ]
 }

@@ -1,23 +1,23 @@
-https://bhdfondos.com.do/wp-content/uploads/bsk-pdf-manager/2026/12/Informacion-Diaria-Fondo-de-FICD-BHD-Fondos-I.pdf
+https://bhdfondos.com.do/wp-content/uploads/bsk-pdf-manager/2026/12/Informacion-Diaria-Fondo-de-FICD-BHD-Fondos-I-1.pdf
 
 InformeDiario
-1 de diciembre de 2026
+2 de diciembre de 2026
 DATOS GENERALES
 Nombre del fondo Tipo de fondo
 Fondo De Inversion Cerrado De Desarrollo BHD Fondos I Fondo de Inversión Cerrado
 Administrador del fondo No. de registro SIMV Moneda de Inversión Benchmark TIAP +5 años
 Natalia Ruiz Garcia SIVFIC-053 Dólar Estadounidense 6.81%
-Rentabilidad de 2.00% US$ 1,329.610212 US$ 116,351,530.47
+Rentabilidad de 2.00% US$ 1,329.681977 US$ 116,357,810.40
 Últimos:
 Comisión por administración Valor de la cuota del día Valor del fondo
 30días 1.96%
-1 junio de 2022 1 junio de 2042 US$ 1,329.538428 8
+1 junio de 2022 1 junio de 2042 US$ 1,329.610212 8
 Valor de la cuota del día anterior Número de aportantes
 Fecha de constitución Fecha de vencimiento
 90días 2.28%
-180días 2.18% CEVALDOM 758 87,508
+180días 2.18% CEVALDOM 757 87,508
 Custodio de valores Duración del portafolio Cantidad de cuotas emitidas
-365 días 15.54%
+365 días 15.53%
 PriceWaterhouseCoopers BBB+fa Feller Rate
 Inicio 7.34% Firma de auditoría Calificación de riesgo Calificadora de riesgo
 COMPOSICIÓN DEL PORTAFOLIO
@@ -27,7 +27,7 @@ Turismo 99.99%
 Acciones 98.16%
 EVOLUCIÓN VALOR CUOTA Y COMPARACIÓN CON BENCHAMARK
 Evolución Valor Cuota Comparación con Benchmark
-1,329.5 1,329.6 Jun-23
+1,329.5 1,329.7 Jun-23
 1,327.4
 1,324.3 BENCHMARK 6.81%
 1,322.1

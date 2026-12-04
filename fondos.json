@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T11:04:57Z",
+ "actualizado": "2026-12-04T19:44:00Z",
  "fuente": "Informes públicos de cada administradora (BHD Fondos: Información Diaria; Alcanza/AFP Siembra: página principal)",
  "fuente_url": "https://bhdfondos.com.do/",
  "nota": "Rentabilidades anualizadas publicadas por la administradora.",
@@ -22,7 +22,7 @@
    "r180": null,
    "r365": 8.19,
    "nota": "Plan de Ahorro Complementario de AFP Siembra (regulado por la SIPEN). La pagina no aclara si la cifra es antes o despues de la comision anual de 2%.",
-   "leido": "2026-12-04T11:04:57Z",
+   "leido": "2026-12-04T19:44:00Z",
    "ok": true,
    "error": null
   },
@@ -40,7 +40,7 @@
    "r90": 8.57,
    "r180": 8.7,
    "r365": 8.54,
-   "leido": "2026-12-04T11:04:57Z",
+   "leido": "2026-12-04T19:44:00Z",
    "ok": true,
    "error": null
   },
@@ -58,7 +58,7 @@
    "r90": 8.14,
    "r180": 8.32,
    "r365": 8.55,
-   "leido": "2026-12-04T11:04:57Z",
+   "leido": "2026-12-04T19:44:00Z",
    "ok": true,
    "error": null
   },
@@ -76,7 +76,7 @@
    "r90": 8.48,
    "r180": 8.48,
    "r365": 8.26,
-   "leido": "2026-12-04T11:04:57Z",
+   "leido": "2026-12-04T19:44:00Z",
    "ok": true,
    "error": null
   },
@@ -94,7 +94,7 @@
    "r90": 7.45,
    "r180": 7.82,
    "r365": 7.73,
-   "leido": "2026-12-04T11:04:57Z",
+   "leido": "2026-12-04T19:44:00Z",
    "ok": true,
    "error": null
   },
@@ -112,7 +112,7 @@
    "r90": 2.27,
    "r180": 2.18,
    "r365": 15.53,
-   "leido": "2026-12-04T11:04:57Z",
+   "leido": "2026-12-04T19:44:00Z",
    "ok": true,
    "error": null
   }

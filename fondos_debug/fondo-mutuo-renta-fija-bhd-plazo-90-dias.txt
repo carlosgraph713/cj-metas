@@ -1,7 +1,7 @@
-https://bhdfondos.com.do/wp-content/uploads/bsk-pdf-manager/2026/12/Informacion-Diaria-BHD-Fondos-Plazo-90.pdf
+https://bhdfondos.com.do/wp-content/uploads/bsk-pdf-manager/2026/12/Informacion-Diaria-BHD-Fondos-Plazo-90-1.pdf
 
 InformeDiario
-3 de diciembre de 2026
+6 de diciembre de 2026
 DATOS GENERALES
 Nombre del fondo Tipo de fondo No. de registro SIMV Fecha de constitución
 Fondo de Inversión SIVFIA-028 2 de enero de 2018
@@ -11,40 +11,40 @@ Administrador del fondo Comisión por Comisión por desempeño Comisión por res
 Jael S. Periche M. administración 20% diferencial con anticipado Peso Dominicano
 Hasta 1.25% benchmark 0.25% sobre monto del
 retiro
-RD$ 1,834.310972 RD$ 1,186,782,572.20
+RD$ 1,835.806260 RD$ 1,184,523,623.71
 Desempeño Rentabilidad Volatilidad RD$ 1,000
 Valor de la cuota del día Valor del fondo
 Inversión mínima de
 adiciones
 RD$ 10,000
-30días 8.19% 0.24% RD$ 10,000 RD$ 1,834.281471 968
+30días 7.76% 0.20% RD$ 10,000 RD$ 1,835.420677 968
 Inversión inicial
 Saldo mínimo de
 Número de aportantes
 mínima permanencia Valor de la cuota del día anterior
-90días 8.14% 0.26%
-CEVALDOM 373 días 7.29%
-180días 8.32% 0.33% Custodio de valores Duración del portafolio Porcentaje participación vinculados
+90días 8.21% 0.27%
+CEVALDOM 372 días 7.31%
+180días 8.35% 0.33% Custodio de valores Duración del portafolio Porcentaje participación vinculados
 PriceWaterhouseCooperS Sin Calificación N/A
-365 días 8.55% 0.02%
+365 días 8.51% 0.02%
 Firma de auditoría Calificación de riesgo Calificadora de riesgo
 COMPOSICIÓN DEL PORTAFOLIO
 Sector Económico Instrumento
-Certificados Financieros 58.05%
-Financiero 68.04% A la Vista 8.15%
-Gobierno 24.38% Fondos mutuos 0.02%
-Notas 24.38%
-Sector Real 7.58%
-Bonos 9.4%
+Certificados Financieros 58.2%
+Financiero 67.94% A la Vista 7.9%
+Gobierno 24.46% Fondos mutuos 0.02%
+Notas 24.46%
+Sector Real 7.6%
+Bonos 9.43%
 EVOLUCIÓN VALOR CUOTA Y COMPARACIÓN CON BENCHAMARK
 Evolución Valor Cuota Comparación con Benchmark
-1,786.6 1,798.2 1,808.5 1,821.3 1,833.5 1,834.3 TIPP de 361 dias a 2 añ 9 o . s 42%
+1,786.6 1,798.2 1,808.5 1,821.3 1,833.5 1,835.8 TIPP de 361 dias a 2 añ 9 o . s 42%
 8.41% 8.63%
 7.88%
 7.22%
 6.29% 6.59% 6.30%
 5.64% 5.90%
-31-Jul-26 31-Aug-26 30-Sep-26 31-Oct-26 30-Nov-26 3-Dec-26 Jun-26 Jul-26 Aug-26 Sep-26 Oct-26
+31-Jul-26 31-Aug-26 30-Sep-26 31-Oct-26 30-Nov-26 6-Dec-26 Jun-26 Jul-26 Aug-26 Sep-26 Oct-26
 Rent. Fondo Rent. Benchmark
 Infórmese de las características esenciales de la inversión en el Fondo Mutuo Renta Fija – BHD Plazo 90 días, las que se encuentran contenidas en el
 folleto informativo y en el reglamento interno del fondo. La rentabilidad o ganancia obtenida en el pasado, no garantiza que se repita en el futuro.

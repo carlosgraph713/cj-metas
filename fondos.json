@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T03:40:34Z",
+ "actualizado": "2026-12-05T19:19:00Z",
  "fuente": "Informes públicos de cada administradora (BHD Fondos: Información Diaria; Alcanza/AFP Siembra: página principal)",
  "fuente_url": "https://bhdfondos.com.do/",
  "nota": "Rentabilidades anualizadas publicadas por la administradora.",
@@ -22,7 +22,7 @@
    "r180": null,
    "r365": 8.19,
    "nota": "Plan de Ahorro Complementario de AFP Siembra (regulado por la SIPEN). La pagina no aclara si la cifra es antes o despues de la comision anual de 2%.",
-   "leido": "2026-12-05T03:40:34Z",
+   "leido": "2026-12-05T19:19:00Z",
    "ok": true,
    "error": null
   },
@@ -40,7 +40,7 @@
    "r90": 8.59,
    "r180": 8.7,
    "r365": 8.53,
-   "leido": "2026-12-05T03:40:34Z",
+   "leido": "2026-12-05T19:19:00Z",
    "ok": true,
    "error": null
   },
@@ -58,7 +58,7 @@
    "r90": 8.21,
    "r180": 8.35,
    "r365": 8.51,
-   "leido": "2026-12-05T03:40:34Z",
+   "leido": "2026-12-05T19:19:00Z",
    "ok": true,
    "error": null
   },
@@ -76,7 +76,7 @@
    "r90": 8.52,
    "r180": 8.49,
    "r365": 8.22,
-   "leido": "2026-12-05T03:40:34Z",
+   "leido": "2026-12-05T19:19:00Z",
    "ok": true,
    "error": null
   },
@@ -87,14 +87,14 @@
    "nombre": "Fondo Mutuo Renta Fija Nacional BHD Liquidez",
    "tipo": "abierto",
    "moneda": "DOP",
-   "url_pdf": "https://bhdfondos.com.do/wp-content/uploads/bsk-pdf-manager/2026/12/Informacion-Diaria-BHD-Liquidez.pdf",
-   "fecha_corte": "2026-12-03",
-   "valor_cuota": 2321.530153,
-   "r30": 7.41,
-   "r90": 7.45,
-   "r180": 7.82,
+   "url_pdf": "https://bhdfondos.com.do/wp-content/uploads/bsk-pdf-manager/2026/12/Informacion-Diaria-BHD-Liquidez-1.pdf",
+   "fecha_corte": "2026-12-06",
+   "valor_cuota": 2322.999565,
+   "r30": 7.27,
+   "r90": 7.46,
+   "r180": 7.81,
    "r365": 7.73,
-   "leido": "2026-12-05T03:40:34Z",
+   "leido": "2026-12-05T19:19:00Z",
    "ok": true,
    "error": null
   },
@@ -112,7 +112,7 @@
    "r90": 2.27,
    "r180": 2.17,
    "r365": 15.52,
-   "leido": "2026-12-05T03:40:34Z",
+   "leido": "2026-12-05T19:19:00Z",
    "ok": true,
    "error": null
   }

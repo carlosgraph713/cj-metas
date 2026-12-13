@@ -1,11 +1,9 @@
 {
- "actualizado": "2026-12-13T02:58:50Z",
+ "actualizado": "2026-12-13T09:41:27Z",
  "fuente": "Informes públicos de cada administradora (BHD Fondos: Información Diaria; Alcanza/AFP Siembra: página principal)",
  "fuente_url": "https://bhdfondos.com.do/",
  "nota": "Rentabilidades anualizadas publicadas por la administradora.",
- "errores": [
-  "alcanza-afp-siembra"
- ],
+ "errores": [],
  "fondos": [
   {
    "id": "alcanza-afp-siembra",
@@ -24,9 +22,9 @@
    "r180": null,
    "r365": 8.02,
    "nota": "Plan de Ahorro Complementario de AFP Siembra (regulado por la SIPEN). La pagina no aclara si la cifra es antes o despues de la comision anual de 2%.",
-   "leido": "2026-12-12T11:52:09Z",
-   "ok": false,
-   "error": "https://www.alcanza.com.do/ -> HTTP 403"
+   "leido": "2026-12-13T09:41:27Z",
+   "ok": true,
+   "error": null
   },
   {
    "id": "fondo-mutuo-renta-fija-bhd-plazo-30-dias",
@@ -42,7 +40,7 @@
    "r90": 8.6,
    "r180": 8.73,
    "r365": 8.53,
-   "leido": "2026-12-13T02:58:50Z",
+   "leido": "2026-12-13T09:41:27Z",
    "ok": true,
    "error": null
   },
@@ -60,7 +58,7 @@
    "r90": 8.29,
    "r180": 8.38,
    "r365": 8.46,
-   "leido": "2026-12-13T02:58:50Z",
+   "leido": "2026-12-13T09:41:27Z",
    "ok": true,
    "error": null
   },
@@ -78,7 +76,7 @@
    "r90": 8.66,
    "r180": 8.59,
    "r365": 8.19,
-   "leido": "2026-12-13T02:58:50Z",
+   "leido": "2026-12-13T09:41:27Z",
    "ok": true,
    "error": null
   },
@@ -96,7 +94,7 @@
    "r90": 7.44,
    "r180": 7.79,
    "r365": 7.73,
-   "leido": "2026-12-13T02:58:50Z",
+   "leido": "2026-12-13T09:41:27Z",
    "ok": true,
    "error": null
   },
@@ -114,7 +112,7 @@
    "r90": 2.26,
    "r180": 2.17,
    "r365": 15.49,
-   "leido": "2026-12-13T02:58:50Z",
+   "leido": "2026-12-13T09:41:27Z",
    "ok": true,
    "error": null
   }

@@ -1,7 +1,7 @@
-https://bhdfondos.com.do/wp-content/uploads/bsk-pdf-manager/2026/12/Informacion-Diaria-BHD-Liquidez-1.pdf
+https://bhdfondos.com.do/wp-content/uploads/bsk-pdf-manager/2026/12/Informacion-Diaria-BHD-Liquidez.pdf
 
 InformeDiario
-13 de diciembre de 2026
+14 de diciembre de 2026
 DATOS GENERALES
 Nombre del fondo Tipo de fondo No. de registro SIMV Fecha de constitución
 Fondo Mutuo Renta Fija Nacional BHD Fondo de Inversión SIVFIA-003 6 de enero de 2015
@@ -9,32 +9,32 @@ Liquidez Abierto
 Administrador del fondo Comisión por Comisión por desempeño Comisión por rescate Moneda de Inversión
 Jael S. Periche M. administración No aplica anticipado Peso Dominicano
 1.75% No aplica
-Rentabilidad de Últimos: RD$ 1,000 RD$ 2,326.204870 RD$ 27,162,105,312.90
+Rentabilidad de Últimos: RD$ 1,000 RD$ 2,326.697525 RD$ 27,099,336,221.31
 Inversión mínima de Valor de la cuota del día Valor del fondo
 adiciones
 RD$ 5,000
-30días 7.32% RD$ 1,000 RD$ 2,325.742321 26,842
+30días 7.34% RD$ 1,000 RD$ 2,326.204870 26,853
 Inversión inicial
 Saldo mínimo de
 mínima permanencia Valor de la cuota del día anterior Número de aportantes
-90días 7.44%
-CEVALDOM 77 días 2.30%
+90días 7.46%
+CEVALDOM 80 días 2.33%
 180días 7.79% Custodio de valores Duración del portafolio Porcentaje participación vinculados
 365 días 7.73% PriceWaterhouseCoopers AAfa/M1 Feller Rate
 Firma de auditoría Calificación de riesgo Calificadora de riesgo
 COMPOSICIÓN DEL PORTAFOLIO
 Sector Económico Instrumento
-Certificados Financieros 84.21%
-Financiero 97.3% A la Vista 12.73%
-Gobierno 2.7%
-Notas 2.7%
+Certificados Financieros 84.15%
+Financiero 97.29% A la Vista 12.78%
+Gobierno 2.71%
+Notas 2.71%
 EVOLUCIÓN VALOR CUOTA Y COMPARACIÓN CON BENCHAMARK
 Evolución Valor Cuota Comparación con Benchmark
 TIPP de 0 a 30 Días
-2,262.1 2,277.6 2,291.5 2,306.0 2,320.2 2,326.2
+2,262.1 2,277.6 2,291.5 2,306.0 2,320.2 2,326.7
 7.88% 7.95% 8.07% 7.42% 7.47% 7.45%
 6.43% 6.68% 6.57% 5.97% 6.69% 6.21%
-31-Jul-26 31-Aug-26 30-Sep-26 31-Oct-26 30-Nov-26 13-Dec-26 Jun-26 Jul-26 Aug-26 Sep-26 Oct-26 Nov-26
+31-Jul-26 31-Aug-26 30-Sep-26 31-Oct-26 30-Nov-26 14-Dec-26 Jun-26 Jul-26 Aug-26 Sep-26 Oct-26 Nov-26
 Rent. Fondo Rent. Benchmark
 Infórmese de las características esenciales de la inversión en el Fondo Mutuo Renta Fija Nacional – BHD Liquidez, las que se encuentran contenidas en
 el prospecto de emisión y en el reglamento interno del fondo. La rentabilidad o ganancia obtenida en el pasado, no garantiza que se repita en el

@@ -1,9 +1,13 @@
 {
- "actualizado": "2026-12-22T17:59:19Z",
+ "actualizado": "2026-12-23T02:29:12Z",
  "fuente": "Informes públicos de cada administradora (BHD Fondos: Información Diaria; Alcanza/AFP Siembra: página principal)",
  "fuente_url": "https://bhdfondos.com.do/",
  "nota": "Rentabilidades anualizadas publicadas por la administradora.",
- "errores": [],
+ "errores": [
+  "fondo-mutuo-renta-fija-bhd-plazo-30-dias",
+  "fondo-mutuo-renta-fija-bhd-tu-futuro",
+  "fondo-mutuo-renta-fija-nacional-bhd-liquidez"
+ ],
  "fondos": [
   {
    "id": "alcanza-afp-siembra",
@@ -22,7 +26,7 @@
    "r180": null,
    "r365": 8.02,
    "nota": "Plan de Ahorro Complementario de AFP Siembra (regulado por la SIPEN). La pagina no aclara si la cifra es antes o despues de la comision anual de 2%.",
-   "leido": "2026-12-22T17:59:19Z",
+   "leido": "2026-12-23T02:29:12Z",
    "ok": true,
    "error": null
   },
@@ -41,8 +45,8 @@
    "r180": 8.76,
    "r365": 8.53,
    "leido": "2026-12-22T17:59:19Z",
-   "ok": true,
-   "error": null
+   "ok": false,
+   "error": "https://bhdfondos.com.do/fondo-mutuo-renta-fija-bhd-plazo-30-dias/ -> HTTP 404"
   },
   {
    "id": "fondo-mutuo-renta-fija-bhd-plazo-90-dias",
@@ -59,8 +63,8 @@
    "r180": 8.56,
    "r365": 8.52,
    "leido": "2026-12-22T17:59:19Z",
-   "ok": true,
-   "error": null
+   "ok": false,
+   "error": "no encontrado hoy"
   },
   {
    "id": "fondo-mutuo-renta-fija-bhd-tu-futuro",
@@ -77,8 +81,8 @@
    "r180": 8.64,
    "r365": 8.15,
    "leido": "2026-12-22T17:59:19Z",
-   "ok": true,
-   "error": null
+   "ok": false,
+   "error": "https://bhdfondos.com.do/fondo-mutuo-renta-fija-bhd-tu-futuro/ -> HTTP 404"
   },
   {
    "id": "fondo-mutuo-renta-fija-nacional-bhd-liquidez",
@@ -95,8 +99,8 @@
    "r180": 7.77,
    "r365": 7.74,
    "leido": "2026-12-22T17:59:19Z",
-   "ok": true,
-   "error": null
+   "ok": false,
+   "error": "https://bhdfondos.com.do/fondo-mutuo-renta-fija-nacional-bhd-liquidez/ -> HTTP 404"
   },
   {
    "id": "fondo-de-inversion-cerrado-de-desarrollo-bhd-fondos-i",
@@ -113,8 +117,8 @@
    "r180": 2.17,
    "r365": 15.45,
    "leido": "2026-12-22T17:59:19Z",
-   "ok": true,
-   "error": null
+   "ok": false,
+   "error": "no encontrado hoy"
   }
  ],
  "en_revision": []
